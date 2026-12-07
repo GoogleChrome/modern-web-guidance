@@ -209,8 +209,8 @@ const openContextMenu = (event) => {
   const x = event.clientX;
   const y = event.clientY;
   if(CSS.supports("anchor-name: --a") ){
-    anchor.style.left = `${x}px`;
-    anchor.style.top = `${y}px`;
+    menuAnchor.style.left = `${x}px`;
+    menuAnchor.style.top = `${y}px`;
   } else {
     popover.style.removeProperty('right');
     popover.style.left = `${x}px`;
@@ -218,7 +218,7 @@ const openContextMenu = (event) => {
   }
 
   enterOnOpen.add(popover);
-  popover.showPopover({ source: anchor });
+  popover.showPopover({ source: menuAnchor });
 };
 
 buttonTrigger.addEventListener("click", (event) => {
@@ -245,10 +245,10 @@ const openContextMenu = (event) => {
   const x = event.clientX;
   const y = event.clientY;
   if(CSS.supports("anchor-name: --a") ){
-    anchor.style.left = `${x}px`;
-    anchor.style.top = `${y}px`;
-    if(!'source' in ToggleEvent.prototype){
-      popover.style.setAttribute('position-area', 'block-end span-inline-end')
+    menuAnchor.style.left = `${x}px`;
+    menuAnchor.style.top = `${y}px`;
+    if(!('source' in ToggleEvent.prototype)){
+      popover.style.setProperty('position-area', 'block-end span-inline-end')
     }
   } 
   // ...
@@ -257,8 +257,8 @@ const openContextMenu = (event) => {
 buttonTrigger.addEventListener("click", (event) => {
   const menu = menuFor(buttonTrigger);
   if (!menu) return;
-  if(!'source' in ToggleEvent.prototype){
-    menu.style.setAttribute('position-area', 'block-end span-inline-start')
+  if(!('source' in ToggleEvent.prototype)){
+    menu.style.setProperty('position-area', 'block-end span-inline-start')
   }
   // ...
 });

@@ -2,7 +2,7 @@
 
 Hovercards provide an interactive preview of content when a user expresses interest in a link (via hover or focus). This is shown to users before they navigate, and either provides the user with the content they need or helps verify that the link will contain the content they are looking for.
 
-If you need plain-text, non-interactive tooltips rather than structured link previews, see `interest-triggered-tooltips` (via `npx -y modern-web-guidance@latest retrieve "interest-triggered-tooltips"`).
+If you need plain-text, non-interactive tooltips rather than structured link previews, see `tooltip` (via `npx -y modern-web-guidance@latest retrieve "tooltip"`).
 
 ## 1. Triggering the hovercard
 
