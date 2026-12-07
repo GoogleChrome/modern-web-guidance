@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Programmatically register client-side JavaScript functions as tools for AI agents using the WebMCP Imperative API."
+description: Programmatically register client-side JavaScript functions as tools for AI agents using the WebMCP Imperative API.
 author: Chrome DevRel
 refresh_date: 2026-11-30
 

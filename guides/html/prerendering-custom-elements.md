@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Server-render a custom element, then hydrate it in place without re-rendering or a flash of unstyled content."
+description: Server-render a custom element, then hydrate it in place without re-rendering or a flash of unstyled content.
 author: Chrome DevRel
 refresh_date: 2026-10-12
 

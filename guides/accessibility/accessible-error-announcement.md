@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Synchronize programmatic accessibility states (like aria-invalid) with the visual :user-invalid state to ensure screen reader users receive error feedback only after interaction, mirroring the visual experience."
+description: Synchronize programmatic accessibility states (like aria-invalid) with the visual :user-invalid state to ensure screen reader users receive error feedback only after interaction, mirroring the visual experience.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

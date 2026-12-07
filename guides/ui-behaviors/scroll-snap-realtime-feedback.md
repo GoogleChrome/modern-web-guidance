@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Provide real-time visual feedback in linked UI elements while a user scrolls through snap-aligned content, before the scroll gesture completes."
+description: Provide real-time visual feedback in linked UI elements while a user scrolls through snap-aligned content, before the scroll gesture completes.
 author: Chrome DevRel
 refresh_date: 2026-11-20
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Ensure critical page state is loaded and stable before initiating a cross-document view transition. This means critical CSS styles are loaded and applied, critical JavaScript is loaded and run, and the HTML visible for the user's initial view of the page has been parsed before the transition runs."
+description: Ensure critical page state is loaded and stable before initiating a cross-document view transition. This means critical CSS styles are loaded and applied, critical JavaScript is loaded and run, and the HTML visible for the user's initial view of the page has been parsed before the transition runs.
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

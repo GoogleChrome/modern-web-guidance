@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Let users view and manage the passkeys registered to their account."
+description: Let users view and manage the passkeys registered to their account.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

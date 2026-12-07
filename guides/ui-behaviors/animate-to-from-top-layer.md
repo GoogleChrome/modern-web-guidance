@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Animate elements such as dialogs, popovers, and tooltips as they're entering/exiting the top layer."
+description: Animate elements such as dialogs, popovers, and tooltips as they're entering/exiting the top layer.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

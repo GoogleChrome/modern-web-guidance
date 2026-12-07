@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a breadcrumb trail that shows the user's location within a site hierarchy and lets them navigate to ancestor pages."
+description: Build a breadcrumb trail that shows the user's location within a site hierarchy and lets them navigate to ancestor pages.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

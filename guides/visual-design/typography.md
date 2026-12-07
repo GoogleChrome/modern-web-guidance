@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Typography best practices for the web, including font sizing units, line height, text wrapping and balancing, and fluid type that scales with the viewport."
+description: Typography best practices for the web, including font sizing units, line height, text wrapping and balancing, and fluid type that scales with the viewport.
 author: Chrome DevRel
 refresh_date: 2026-11-06
 

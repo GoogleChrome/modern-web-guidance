@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a loading spinner that communicates busy state to all users, respects reduced-motion preferences, and animates efficiently."
+description: Build a loading spinner that communicates busy state to all users, respects reduced-motion preferences, and animates efficiently.
 author: Chrome DevRel
 refresh_date: 2026-11-17
 

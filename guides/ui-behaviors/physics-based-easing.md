@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create custom, physics-based animation and transition effects, like bounce and spring, that feel more natural and engaging than traditional easing curves."
+description: Create custom, physics-based animation and transition effects, like bounce and spring, that feel more natural and engaging than traditional easing curves.
 author: Chrome DevRel
 refresh_date: 2026-08-27
 

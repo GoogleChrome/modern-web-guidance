@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Render scenes with thousands of different objects, such as CAD assemblies, multi-layer design canvases, or large 3D worlds whose visible objects change as the camera moves, at high frame rates."
+description: Render scenes with thousands of different objects, such as CAD assemblies, multi-layer design canvases, or large 3D worlds whose visible objects change as the camera moves, at high frame rates.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build components that adapt visual logic based on semantic context using CSS container style queries."
+description: Build components that adapt visual logic based on semantic context using CSS container style queries.
 author: Chrome DevRel
 refresh_date: 2026-08-07
 

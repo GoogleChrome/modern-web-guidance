@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Register a passkey for an existing user account."
+description: Register a passkey for an existing user account.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

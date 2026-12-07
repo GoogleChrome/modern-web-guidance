@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build scroll shadows or fading edges that appear only when there's actually more content to scroll to in that direction."
+description: Build scroll shadows or fading edges that appear only when there's actually more content to scroll to in that direction.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

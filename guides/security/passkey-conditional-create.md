@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Silently register a passkey for an existing user after a successful password login."
+description: Silently register a passkey for an existing user after a successful password login.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

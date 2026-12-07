@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Safely parse and display untrusted HTML content from user input by removing unsafe elements and attributes."
+description: Safely parse and display untrusted HTML content from user input by removing unsafe elements and attributes.
 author: Chrome DevRel
 refresh_date: 2026-11-30
 

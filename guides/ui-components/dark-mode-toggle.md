@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a dark mode toggle component that allows users to override their system color scheme preference for the current site."
+description: Build a dark mode toggle component that allows users to override their system color scheme preference for the current site.
 author: Chrome DevRel
 refresh_date: 2026-10-05
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Synchronize navigation indicators, linked content panels, and analytics tracking with the actively snapped item in a scrollable container."
+description: Synchronize navigation indicators, linked content panels, and analytics tracking with the actively snapped item in a scrollable container.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

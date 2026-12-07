@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a hovercard component that displays an interactive structured preview of the page a certain type of link (e.g. a user profile) will navigate to when hovered over."
+description: Build a hovercard component that displays an interactive structured preview of the page a certain type of link (e.g. a user profile) will navigate to when hovered over.
 author: Chrome DevRel
-refresh_date: 2026-11-24
+refresh_date: 2026-12-04
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -25,7 +25,7 @@ refresh_date: 2026-11-24
 
 Hovercards provide an interactive preview of content when a user expresses interest in a link (via hover or focus). This is shown to users before they navigate, and either provides the user with the content they need or helps verify that the link will contain the content they are looking for.
 
-If you need plain-text, non-interactive tooltips rather than structured link previews, see [Show a tooltip when hovering](/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips).
+If you need plain-text, non-interactive tooltips rather than structured link previews, see [Show a tooltip when hovering](/docs/modern-web-guidance/guides/ui-components/tooltip).
 
 ## 1. Triggering the hovercard
 

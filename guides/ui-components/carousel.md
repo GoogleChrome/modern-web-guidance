@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a carousel component that displays a set of items in a horizontal or vertical layout."
+description: Build a carousel component that displays a set of items in a horizontal or vertical layout.
 author: Chrome DevRel
 refresh_date: 2026-11-13
 

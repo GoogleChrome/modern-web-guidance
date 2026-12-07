@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Respect the operating system's text scale preference for a page so font sizes, layout, and rem-based measurements follow the user's accessibility settings."
+description: Respect the operating system's text scale preference for a page so font sizes, layout, and rem-based measurements follow the user's accessibility settings.
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Animate or override individual CSS transform properties (e.g. translate, rotate, scale) independently of other transform properties on a single element."
+description: Animate or override individual CSS transform properties (e.g. translate, rotate, scale) independently of other transform properties on a single element.
 author: Chrome DevRel
 refresh_date: 2026-08-27
 

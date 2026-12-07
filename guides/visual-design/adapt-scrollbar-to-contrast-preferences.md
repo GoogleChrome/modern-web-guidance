@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Enhance scrollbar visibility for users who prefer high-contrast interfaces"
+description: Enhance scrollbar visibility for users who prefer high-contrast interfaces
 author: Chrome DevRel
 refresh_date: 2026-11-13
 

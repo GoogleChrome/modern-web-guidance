@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Stagger animation or transition timing across sibling elements so each one starts after a computed delay based on its position in the sibling list."
+description: Stagger animation or transition timing across sibling elements so each one starts after a computed delay based on its position in the sibling list.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a card component that adapts its presentation to its own available space and contents."
+description: Build a card component that adapts its presentation to its own available space and contents.
 author: Chrome DevRel
 refresh_date: 2026-10-20
 

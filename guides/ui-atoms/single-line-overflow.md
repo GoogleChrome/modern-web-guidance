@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Show text that must stay on one line, such as a tab label, table cell, navigation item, or file name, in a space it may not fit, without breaking the layout or losing the text."
+description: Show text that must stay on one line, such as a tab label, table cell, navigation item, or file name, in a space it may not fit, without breaking the layout or losing the text.
 author: Chrome DevRel
-refresh_date: 2026-11-09
+refresh_date: 2026-12-04
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -287,7 +287,7 @@ A tooltip is exposed as the element's description, while the label stays its nam
 If the tooltip only repeats the label, hide it from assistive technology (`aria-hidden="true"`), or screen readers announce the text twice.
 If it adds information, leave it exposed: name and description are announced as different things. If it also repeats the label, hide that part of the tooltip (`aria-hidden="true"` on it), so the description holds only the addition.
 DO NOT rely on `title` alone: it is unreachable from the keyboard and on touch.
-See [Show a tooltip when hovering](/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips) for tooltips.
+See [Show a tooltip when hovering](/docs/modern-web-guidance/guides/ui-components/tooltip) for tooltips.
 
 ## Detecting whether the text is truncated
 

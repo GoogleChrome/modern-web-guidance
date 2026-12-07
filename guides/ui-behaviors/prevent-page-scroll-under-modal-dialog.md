@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Prevent the underlying page from scrolling while a modal dialog is open."
+description: Prevent the underlying page from scrolling while a modal dialog is open.
 author: Chrome DevRel
 refresh_date: 2026-10-07
 

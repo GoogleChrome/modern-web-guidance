@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create a custom select component whose dropdown is animated. For example, the menu fades or slides into view, or the options animate upon selection."
+description: Create a custom select component whose dropdown is animated. For example, the menu fades or slides into view, or the options animate upon selection.
 author: Chrome DevRel
 refresh_date: 2026-11-07
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Capture and export dynamic HTML content as images or video frames from within canvas."
+description: Capture and export dynamic HTML content as images or video frames from within canvas.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

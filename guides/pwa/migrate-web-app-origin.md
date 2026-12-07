@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Transfer an installed web app to a new origin while preserving user configuration and OS-level shortcuts."
+description: Transfer an installed web app to a new origin while preserving user configuration and OS-level shortcuts.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

@@ -118,6 +118,10 @@ toc:
   path: /docs/modern-web-guidance/guides/ui-components/progress-ring
 - title: "Responsive Site Navigation"
   path: /docs/modern-web-guidance/guides/ui-components/navbar
+- title: "Show a tooltip when hovering"
+  path: /docs/modern-web-guidance/guides/ui-components/tooltip
+- title: "Skeleton loading pattern"
+  path: /docs/modern-web-guidance/guides/ui-components/skeleton
 - title: "Stack Drill Down"
   path: /docs/modern-web-guidance/guides/ui-components/stack-drill-down
 - title: "Styling Checkboxes"
@@ -190,8 +194,6 @@ toc:
   path: /docs/modern-web-guidance/guides/ui-behaviors/search-hidden-content
 - title: "Set a scroll target for the initial render"
   path: /docs/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load
-- title: "Show a tooltip when hovering"
-  path: /docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips
 - title: "Smoothly rearrange cards, lists, and groups of elements on add, remove, or reorder"
   path: /docs/modern-web-guidance/guides/ui-behaviors/group-element-transitions
 - title: "Sortable Table"

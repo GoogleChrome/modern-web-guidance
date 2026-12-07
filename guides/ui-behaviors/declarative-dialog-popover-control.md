@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Toggle the visibility of a dialog or popover from a button without writing JavaScript."
+description: Toggle the visibility of a dialog or popover from a button without writing JavaScript.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

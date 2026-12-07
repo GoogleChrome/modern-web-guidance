@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Style a native range slider with custom track, thumb, fill, and focus states while preserving native functionality and accessibility."
+description: Style a native range slider with custom track, thumb, fill, and focus states while preserving native functionality and accessibility.
 author: Chrome DevRel
 refresh_date: 2026-11-10
 

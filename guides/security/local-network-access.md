@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Access resources on a user's local network or loopback interface from a public web application."
+description: Access resources on a user's local network or loopback interface from a public web application.
 author: Chrome DevRel
 refresh_date: 2026-10-07
 

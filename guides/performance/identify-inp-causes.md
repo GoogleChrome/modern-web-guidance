@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Identify slow-running JavaScript and other causes of poor Interaction to Next Paint (INP) responsiveness."
+description: Identify slow-running JavaScript and other causes of poor Interaction to Next Paint (INP) responsiveness.
 author: Chrome DevRel
 refresh_date: 2026-10-26
 

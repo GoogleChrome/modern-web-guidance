@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Declaratively update a page with content streamed later into the same HTML document or via imperative JavaScript APIs."
+description: Declaratively update a page with content streamed later into the same HTML document or via imperative JavaScript APIs.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

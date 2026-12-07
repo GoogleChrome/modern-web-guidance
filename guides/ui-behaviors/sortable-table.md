@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Progressively enhance a data table with behaviors that allow users to sort rows by clicking on column headers."
+description: Progressively enhance a data table with behaviors that allow users to sort rows by clicking on column headers.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

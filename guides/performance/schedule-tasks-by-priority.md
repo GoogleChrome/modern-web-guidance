@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Schedule, reprioritize, or abort queued tasks across priority levels so critical user input runs ahead of background work."
+description: Schedule, reprioritize, or abort queued tasks across priority levels so critical user input runs ahead of background work.
 author: Chrome DevRel
 refresh_date: 2026-11-10
 

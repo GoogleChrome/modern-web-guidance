@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Match checkboxes, radio buttons, range sliders, and progress bars to your site's color palette without replacing them with custom components."
+description: Match checkboxes, radio buttons, range sliders, and progress bars to your site's color palette without replacing them with custom components.
 author: Chrome DevRel
 refresh_date: 2026-11-20
 

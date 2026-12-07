@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a toolbar component that displays a set of controls for performing actions."
+description: Build a toolbar component that displays a set of controls for performing actions.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

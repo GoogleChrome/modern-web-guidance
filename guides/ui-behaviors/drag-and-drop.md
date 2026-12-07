@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Support dragging to rearrange the children of a container along one axis (horizontal or vertical) while preserving their state and accessible order."
+description: Support dragging to rearrange the children of a container along one axis (horizontal or vertical) while preserving their state and accessible order.
 author: Chrome DevRel
 refresh_date: 2026-11-13
 

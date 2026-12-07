@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Implement accessible spatial navigation using arrow keys that works correctly in different layout modes (grid etc)"
+description: Implement accessible spatial navigation using arrow keys that works correctly in different layout modes (grid etc)
 author: Chrome DevRel
 refresh_date: 2026-11-04
 

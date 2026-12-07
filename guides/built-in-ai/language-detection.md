@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Detect the language of user-generated content or already present site content."
+description: Detect the language of user-generated content or already present site content.
 author: Chrome DevRel
 refresh_date: 2026-11-27
 

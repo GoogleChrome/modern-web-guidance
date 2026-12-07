@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Authenticate returning users in place with their saved passkeys or passwords before navigating to a sign-in page or interrupting their workflow."
+description: Authenticate returning users in place with their saved passkeys or passwords before navigating to a sign-in page or interrupting their workflow.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

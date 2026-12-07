@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Optimize the relative priority of preloaded content to reduce critical resource load delays."
+description: Optimize the relative priority of preloaded content to reduce critical resource load delays.
 author: Chrome DevRel
 refresh_date: 2026-05-14
 

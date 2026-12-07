@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Encapsulate a component's DOM and styles with Shadow DOM, construct the tree efficiently with HTML templates, and project consumer content with slots."
+description: Encapsulate a component's DOM and styles with Shadow DOM, construct the tree efficiently with HTML templates, and project consumer content with slots.
 author: Chrome DevRel
-refresh_date: 2026-10-12
+refresh_date: 2026-12-01
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -24,7 +24,7 @@ A shadow root is an encapsulated DOM subtree attached to a host element: styles 
 this.attachShadow({ mode: 'open', delegatesFocus: true });
 ```
 
-`delegatesFocus: true` makes focusing the host move focus to the first focusable element inside the shadow tree, routes `:focus` styling to the host, and on form-associated custom elements (`static formAssociated = true`) forwards `<label>` clicks to the inner control. Set it whenever the component wraps focusable controls. Use `mode: 'open'` in almost all cases so dev tools, page scripts, and server hydration can reach `element.shadowRoot` (see [Web Components Orientation](/docs/modern-web-guidance/guides/html/web-components)).
+`delegatesFocus: true` makes focusing the host move focus to the first focusable element inside the shadow tree, routes `:focus` styling to the host, and on form-associated custom elements (`static formAssociated = true`) forwards `<label>` clicks to the inner control. Set it whenever the component wraps focusable controls, but not when the host itself is focusable and has a role and state: focus then skips the host, so its role and state aren't announced. Use `mode: 'open'` in almost all cases so dev tools, page scripts, and server hydration can reach `element.shadowRoot` (see [Web Components Orientation](/docs/modern-web-guidance/guides/html/web-components)).
 
 ## Templates: construct the tree efficiently
 

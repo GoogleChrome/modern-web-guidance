@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Verify a signed-in user's identity using their existing passkeys before a sensitive action."
+description: Verify a signed-in user's identity using their existing passkeys before a sensitive action.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

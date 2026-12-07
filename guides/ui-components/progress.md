@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a styled progress bar that communicates completion of a task or process, in both determinate and indeterminate states."
+description: Build a styled progress bar that communicates completion of a task or process, in both determinate and indeterminate states.
 author: Chrome DevRel
 refresh_date: 2026-10-17
 

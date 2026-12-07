@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Calculate the size of an element based on its intrinsic size, while ensuring it fits within given design constraints."
+description: Calculate the size of an element based on its intrinsic size, while ensuring it fits within given design constraints.
 author: Chrome DevRel
 refresh_date: 2026-11-04
 

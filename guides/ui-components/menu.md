@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a menu component that displays a list of options or actions, with support for nested submenus."
+description: Build a menu component that displays a list of options or actions, with support for nested submenus.
 author: Chrome DevRel
 refresh_date: 2026-12-01
 

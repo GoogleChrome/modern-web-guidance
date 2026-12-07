@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Run custom machine learning models, such as classifiers, small vision or audio networks, or similarity scoring, directly in the browser on the user's device."
+description: Run custom machine learning models, such as classifiers, small vision or audio networks, or similarity scoring, directly in the browser on the user's device.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

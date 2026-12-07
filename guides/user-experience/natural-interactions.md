@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Implement natural interactions with clear hover, focus, and press feedback, motion that opens from its trigger, swipeable content, and keyboard-reachable actions."
+description: Implement natural interactions with clear hover, focus, and press feedback, motion that opens from its trigger, swipeable content, and keyboard-reachable actions.
 author: Chrome DevRel
-refresh_date: 2026-11-24
+refresh_date: 2026-12-04
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -127,7 +127,7 @@ For large, rapid translations (such as a full-screen sheet sliding into view), a
 }
 ```
 
-For tooltips and previews triggered on hover, focus, or long-press, see [Show a tooltip when hovering](/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips) and [Interest Triggered Action Previews](/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-action-previews).
+For tooltips and previews triggered on hover, focus, or long-press, see [Show a tooltip when hovering](/docs/modern-web-guidance/guides/ui-components/tooltip) and [Interest Triggered Action Previews](/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-action-previews).
 
 ## Fallback strategies
 

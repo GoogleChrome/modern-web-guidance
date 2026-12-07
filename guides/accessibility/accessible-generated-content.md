@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Use CSS generated content (`::before`/`::after`) in ways that stay accessible, including alternative text for decorative content."
+description: Use CSS generated content (`::before`/`::after`) in ways that stay accessible, including alternative text for decorative content.
 author: Chrome DevRel
 refresh_date: 2026-10-27
 

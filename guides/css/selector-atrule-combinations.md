@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Target elements based on the intersection or union of selectors and conditional @-rules while minimizing repetition."
+description: Target elements based on the intersection or union of selectors and conditional @-rules while minimizing repetition.
 author: Chrome DevRel
 refresh_date: 2026-10-05
 

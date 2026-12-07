@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Conditionally apply certain CSS rules or declarations only if a certain at-rule is supported by the browser."
+description: Conditionally apply certain CSS rules or declarations only if a certain at-rule is supported by the browser.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

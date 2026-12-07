@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Calculate the total time a user actually spent viewing a page, excluding periods when the tab was in the background."
+description: Calculate the total time a user actually spent viewing a page, excluding periods when the tab was in the background.
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

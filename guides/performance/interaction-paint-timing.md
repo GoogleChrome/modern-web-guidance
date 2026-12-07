@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Measure the time it takes for user interactions and client-side navigations to render new contentful updates on screen."
+description: Measure the time it takes for user interactions and client-side navigations to render new contentful updates on screen.
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

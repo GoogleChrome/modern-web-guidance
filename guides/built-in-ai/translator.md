@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Translate text between languages using the on-device Translator API."
+description: Translate text between languages using the on-device Translator API.
 author: Chrome DevRel
 refresh_date: 2026-11-27
 

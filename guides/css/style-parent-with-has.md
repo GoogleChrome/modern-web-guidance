@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Style parent elements of a form field (e.g. labels or fieldsets) when the field is invalid."
+description: Style parent elements of a form field (e.g. labels or fieldsets) when the field is invalid.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

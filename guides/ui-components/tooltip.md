@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click."
+description: Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.
 author: Chrome DevRel
-refresh_date: 2026-11-24
+refresh_date: 2026-12-04
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -332,5 +332,5 @@ Instead, gate `inset: auto` and `margin: 0` inside `@supports` for the specific 
 ```
 
 <footer class="guidance-source nocontent" data-nosnippet>
-  Source: <a href="https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/guides/ui-behaviors/interest-triggered-tooltips/guide.md">interest-triggered-tooltips guide on GitHub</a>
+  Source: <a href="https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/guides/ui-components/tooltip/guide.md">tooltip guide on GitHub</a>
 </footer>

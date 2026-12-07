@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-refresh_date: 2026-12-01
+refresh_date: 2026-12-07
 description: An interactive directory of guides in Modern Web Guidance.
 author: Chrome DevRel
 image_path: image/cover.png
@@ -14,7 +14,7 @@ keywords: googleai,category:AiAndMachineLearning
 
 # Modern Web Guidance guides
 
-{{ macros.Date('December 1, 2026') }}
+{{ macros.Date('December 7, 2026') }}
 
 {% include "/docs/modern-web-guidance/_guide-promo.html" %}
 
@@ -253,6 +253,14 @@ Explore the guides available in Modern Web Guidance organized by category.
     <div class="guidance-card-title">Responsive Site Navigation</div>
     <div class="guidance-card-desc">Build a site navigation bar that adapts across screen sizes and indicates the current page.</div>
   </a>
+  <a class="guidance-card" href="/docs/modern-web-guidance/guides/ui-components/tooltip">
+    <div class="guidance-card-title">Show a tooltip when hovering</div>
+    <div class="guidance-card-desc">Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.</div>
+  </a>
+  <a class="guidance-card" href="/docs/modern-web-guidance/guides/ui-components/skeleton">
+    <div class="guidance-card-title">Skeleton loading pattern</div>
+    <div class="guidance-card-desc">Build skeleton placeholders from existing semantic content using one loading hook and border-shape, so loading states reserve space and reduce layout shifts.</div>
+  </a>
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/ui-components/stack-drill-down">
     <div class="guidance-card-title">Stack Drill Down</div>
     <div class="guidance-card-desc">Build full-screen hierarchical navigation that lets users drill down into nested views and swipe or navigate back to return, with browser history kept in sync.</div>
@@ -397,10 +405,6 @@ Explore the guides available in Modern Web Guidance organized by category.
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load">
     <div class="guidance-card-title">Set a scroll target for the initial render</div>
     <div class="guidance-card-desc">Build a scrollable list of elements (e.g. a carousel of images or a chat conversation thread) that can be displayed with a particular element scrolled into view on the initial render.</div>
-  </a>
-  <a class="guidance-card" href="/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips">
-    <div class="guidance-card-title">Show a tooltip when hovering</div>
-    <div class="guidance-card-desc">Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.</div>
   </a>
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/ui-behaviors/group-element-transitions">
     <div class="guidance-card-title">Smoothly rearrange cards, lists, and groups of elements on add, remove, or reorder</div>

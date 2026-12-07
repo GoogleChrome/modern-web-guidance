@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Customize the styling of form fields that have been autofilled and not edited by the user"
+description: Customize the styling of form fields that have been autofilled and not edited by the user
 author: Chrome DevRel
 refresh_date: 2026-11-05
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a pull-to-reveal feature that would enable the user to pull down on the screen to reveal more content, like a search bar."
+description: Build a pull-to-reveal feature that would enable the user to pull down on the screen to reveal more content, like a search bar.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

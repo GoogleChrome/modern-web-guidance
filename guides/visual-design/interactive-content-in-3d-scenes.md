@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Integrate interactive HTML elements into a 3D scene."
+description: Integrate interactive HTML elements into a 3D scene.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Compile C/C++ to WebAssembly using Emscripten"
+description: Compile C/C++ to WebAssembly using Emscripten
 author: Chrome DevRel
 refresh_date: 2026-10-29
 

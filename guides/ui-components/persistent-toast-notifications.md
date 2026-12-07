@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create non-intrusive toast and overlay notifications for persistent, stackable messaging and state communication."
+description: Create non-intrusive toast and overlay notifications for persistent, stackable messaging and state communication.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

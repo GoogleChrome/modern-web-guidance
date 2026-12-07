@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Improve page load performance by prefetching or prerendering pages that the user is likely to visit next."
+description: Improve page load performance by prefetching or prerendering pages that the user is likely to visit next.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

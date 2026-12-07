@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Add text decorations such as underlines, overlines, strikethroughs, or entirely custom shapes, with reveal animations, custom offsets and end insets, and flexible ink skipping."
+description: Add text decorations such as underlines, overlines, strikethroughs, or entirely custom shapes, with reveal animations, custom offsets and end insets, and flexible ink skipping.
 author: Chrome DevRel
-refresh_date: 2026-11-08
+refresh_date: 2026-12-01
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -15,6 +15,7 @@ refresh_date: 2026-11-08
   <a class="guidance-chip" href="https://webstatus.dev/features/text-decoration">text-decoration</a>
   <a class="guidance-chip" href="https://webstatus.dev/features/text-decoration-skip-ink">text-decoration-skip-ink</a>
   <a class="guidance-chip" href="https://webstatus.dev/features/text-decoration-skip-ink-all">text-decoration-skip-ink: all</a>
+  <a class="guidance-chip" href="https://webstatus.dev/features/text-decoration-inset">text-decoration-inset</a>
   <a class="guidance-chip" href="https://webstatus.dev/features/text-decoration-skip-spaces">text-decoration-skip-spaces</a>
   <a class="guidance-chip" href="https://webstatus.dev/features/background-clip-border-area">background-clip: border-area</a>
   <a class="guidance-chip" href="https://webstatus.dev/features/border-shape">border-shape</a>

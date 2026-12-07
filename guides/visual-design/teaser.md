@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Fade out or blur the end of hard-truncated or payment-walled content so that it blends into the background behind it."
+description: Fade out or blur the end of hard-truncated or payment-walled content so that it blends into the background behind it.
 author: Chrome DevRel
 refresh_date: 2026-11-17
 

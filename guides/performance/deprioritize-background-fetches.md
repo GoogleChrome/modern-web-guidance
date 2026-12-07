@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Deprioritize background data fetches made with the Fetch API to prevent network contention with user-initiated requests."
+description: Deprioritize background data fetches made with the Fetch API to prevent network contention with user-initiated requests.
 author: Chrome DevRel
 refresh_date: 2026-05-14
 

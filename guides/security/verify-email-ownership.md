@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Verify that a user owns an email address during account creation, sign-in, or recovery without sending a one-time passcode or magic link email."
+description: Verify that a user owns an email address during account creation, sign-in, or recovery without sending a one-time passcode or magic link email.
 author: Chrome DevRel
 refresh_date: 2026-10-07
 

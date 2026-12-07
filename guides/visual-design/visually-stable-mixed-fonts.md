@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Define font styles such that text remains readable and visually consistent in situations where multiple fonts are used to render a single block of text."
+description: Define font styles such that text remains readable and visually consistent in situations where multiple fonts are used to render a single block of text.
 author: Chrome DevRel
 refresh_date: 2026-08-27
 

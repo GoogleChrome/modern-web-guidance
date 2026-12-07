@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Let users swipe horizontally on a list item or content pane to reveal contextual action buttons or a side menu without automatically triggering an action."
+description: Let users swipe horizontally on a list item or content pane to reveal contextual action buttons or a side menu without automatically triggering an action.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

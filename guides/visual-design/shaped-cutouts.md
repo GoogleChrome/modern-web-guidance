@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Combine multiple shapes to create complex cutouts or 'knockout' effects in elements, such as adding a notch to an element."
+description: Combine multiple shapes to create complex cutouts or 'knockout' effects in elements, such as adding a notch to an element.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Highlight the currently visible section of a page in a navigation menu"
+description: Highlight the currently visible section of a page in a navigation menu
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

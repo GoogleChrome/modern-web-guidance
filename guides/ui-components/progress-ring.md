@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a progress ring component that visually represents the completion status of a task or process, with support for content in the center and brand-consistent styling."
+description: Build a progress ring component that visually represents the completion status of a task or process, with support for content in the center and brand-consistent styling.
 author: Chrome DevRel
 refresh_date: 2026-11-19
 

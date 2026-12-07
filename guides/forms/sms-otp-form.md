@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Verify user phone numbers and one-time passcodes delivered over SMS with automatic code extraction and accessible form input."
+description: Verify user phone numbers and one-time passcodes delivered over SMS with automatic code extraction and accessible form input.
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

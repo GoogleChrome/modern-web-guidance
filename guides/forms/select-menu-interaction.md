@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Validate that a non-default option has been chosen in a select menu only after the user has interacted with the control."
+description: Validate that a non-default option has been chosen in a select menu only after the user has interacted with the control.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Apply custom visual effects with WebGL shaders to HTML content."
+description: Apply custom visual effects with WebGL shaders to HTML content.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

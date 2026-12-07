@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Speed up large data-parallel calculations, such as physics simulations, matrix math, or statistical models, on the user's device."
+description: Speed up large data-parallel calculations, such as physics simulations, matrix math, or statistical models, on the user's device.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

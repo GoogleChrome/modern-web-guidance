@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create persistent onboarding walkthroughs using tethered native overlays that stay open during user interaction."
+description: Create persistent onboarding walkthroughs using tethered native overlays that stay open during user interaction.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

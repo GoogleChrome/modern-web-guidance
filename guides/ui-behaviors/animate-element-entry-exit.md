@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Smoothly hide/show elements as they are added/removed from the DOM or as their display values are toggled."
+description: Smoothly hide/show elements as they are added/removed from the DOM or as their display values are toggled.
 author: Chrome DevRel
 refresh_date: 2026-11-07
 

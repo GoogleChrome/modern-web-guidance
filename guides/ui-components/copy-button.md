@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a copy button that copies text from arbitrary elements to the clipboard."
+description: Build a copy button that copies text from arbitrary elements to the clipboard.
 author: Chrome DevRel
 refresh_date: 2026-11-24
 

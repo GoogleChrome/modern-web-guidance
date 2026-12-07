@@ -1,8 +1,8 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create custom select pickers whose options are positioned in unique or interesting ways, rather than the traditional stacked list of options."
+description: Create custom select pickers whose options are positioned in unique or interesting ways, rather than the traditional stacked list of options.
 author: Chrome DevRel
-refresh_date: 2026-11-09
+refresh_date: 2026-12-01
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -115,7 +115,7 @@ select.grid-picker {
       box-sizing: border-box;
       min-inline-size: 1.6em;
       aspect-ratio: 1;
-      padding-right: 0.12em;
+      padding-bottom: 0.12em;
       padding-left: 0.05em;
       border-radius: 50%;
       background: var(--primary-color);

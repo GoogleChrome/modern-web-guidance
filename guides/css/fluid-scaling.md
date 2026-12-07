@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Scale items like font size, spacing, and media sizes smoothly based on the parent container's size rather than using fixed breakpoints"
+description: Scale items like font size, spacing, and media sizes smoothly based on the parent container's size rather than using fixed breakpoints
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

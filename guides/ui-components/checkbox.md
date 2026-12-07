@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Style checkboxes, including custom icons, layout, colors, check/uncheck animations, while preserving native functionality and accessibility."
+description: Style checkboxes, including custom icons, layout, colors, check/uncheck animations, while preserving native functionality and accessibility.
 author: Chrome DevRel
 refresh_date: 2026-11-04
 

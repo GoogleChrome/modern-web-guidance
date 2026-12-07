@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Compare and validate web origins and sites safely across cross-document messages and URLs without error-prone string parsing."
+description: Compare and validate web origins and sites safely across cross-document messages and URLs without error-prone string parsing.
 author: Chrome DevRel
 refresh_date: 2026-11-02
 

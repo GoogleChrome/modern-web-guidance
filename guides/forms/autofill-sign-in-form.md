@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a sign-in form with correct autocomplete values and autofill support."
+description: Build a sign-in form with correct autocomplete values and autofill support.
 author: Chrome DevRel
 refresh_date: 2026-11-10
 

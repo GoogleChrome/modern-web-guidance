@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Expose content rendered in a canvas to browser features like assistive technologies, translation, or reading mode."
+description: Expose content rendered in a canvas to browser features like assistive technologies, translation, or reading mode.
 author: Chrome DevRel
 refresh_date: 2026-11-12
 

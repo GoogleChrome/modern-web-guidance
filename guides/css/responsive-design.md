@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build UI that adapts to container and viewport size, including container queries, dynamic viewport units, aspect ratios, and responsive typography."
+description: Build UI that adapts to container and viewport size, including container queries, dynamic viewport units, aspect ratios, and responsive typography.
 author: Chrome DevRel
 refresh_date: 2026-11-06
 

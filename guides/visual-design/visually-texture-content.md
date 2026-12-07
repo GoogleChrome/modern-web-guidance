@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Apply realistic weathering and texture patterns to elements to give them an organic, aged, or physical material appearance."
+description: Apply realistic weathering and texture patterns to elements to give them an organic, aged, or physical material appearance.
 author: Chrome DevRel
 refresh_date: 2026-10-26
 

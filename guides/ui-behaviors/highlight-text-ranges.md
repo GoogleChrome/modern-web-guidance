@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Highlight arbitrary text ranges on a page such as search results, spelling errors, or collaborative editing cursors."
+description: Highlight arbitrary text ranges on a page such as search results, spelling errors, or collaborative editing cursors.
 author: Chrome DevRel
 refresh_date: 2026-11-10
 

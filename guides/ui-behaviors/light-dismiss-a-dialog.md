@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create a modal dialog that can be closed via light dismiss (i.e. clicking or tapping outside of the dialog)"
+description: Create a modal dialog that can be closed via light dismiss (i.e. clicking or tapping outside of the dialog)
 author: Chrome DevRel
 refresh_date: 2026-11-04
 

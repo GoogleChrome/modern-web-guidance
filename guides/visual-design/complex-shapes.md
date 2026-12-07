@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Clip elements and their content to any free-form shape, like a symbol, brush stroke, or organic texture for more expressive designs."
+description: Clip elements and their content to any free-form shape, like a symbol, brush stroke, or organic texture for more expressive designs.
 author: Chrome DevRel
 refresh_date: 2026-08-27
 

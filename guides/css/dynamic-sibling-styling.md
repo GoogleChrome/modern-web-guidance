@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create dynamic visual spectrums or layout arrangements that automatically adapt to the number of elements in a group."
+description: Create dynamic visual spectrums or layout arrangements that automatically adapt to the number of elements in a group.
 author: Chrome DevRel
 refresh_date: 2026-07-09
 

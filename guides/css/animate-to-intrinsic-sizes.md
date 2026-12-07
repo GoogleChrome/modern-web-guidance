@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Smoothly animate interactive components (like accordions, menus, and expanding cards) to and from their natural dimensions."
+description: Smoothly animate interactive components (like accordions, menus, and expanding cards) to and from their natural dimensions.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 

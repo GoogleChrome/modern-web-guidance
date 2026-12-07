@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build an accessible switch with the native HTML switch attribute, falling back to a styled checkbox when not supported."
+description: Build an accessible switch with the native HTML switch attribute, falling back to a styled checkbox when not supported.
 author: Chrome DevRel
 refresh_date: 2026-11-13
 

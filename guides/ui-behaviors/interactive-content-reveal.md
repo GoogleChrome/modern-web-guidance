@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Create interactive reveal effects, such as a spotlight that follows the user's pointer to uncover details within an image or UI section."
+description: Create interactive reveal effects, such as a spotlight that follows the user's pointer to uncover details within an image or UI section.
 author: Chrome DevRel
 refresh_date: 2026-11-08
 

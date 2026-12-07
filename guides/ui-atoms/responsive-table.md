@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-description: "Build a data table that presents tabular data with proper header semantics, and remains readable and navigable on small screens and with assistive technologies."
+description: Build a data table that presents tabular data with proper header semantics, and remains readable and navigable on small screens and with assistive technologies.
 author: Chrome DevRel
 refresh_date: 2026-11-09
 
