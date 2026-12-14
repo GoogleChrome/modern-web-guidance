@@ -2,7 +2,7 @@ project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
 description: Build a breadcrumb trail that shows the user's location within a site hierarchy and lets them navigate to ancestor pages.
 author: Chrome DevRel
-refresh_date: 2026-11-09
+refresh_date: 2026-12-10
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -25,7 +25,7 @@ refresh_date: 2026-11-09
 
 Breadcrumbs show where the user is in a site hierarchy and link to each ancestor page.
 
-This is not for switching between views of the same page (tabs) or for site-wide navigation (a navbar).
+This is not for switching between views of the same page (see [Tabbed interfaces](/docs/modern-web-guidance/guides/ui-components/tabs)) or for site-wide navigation (see [Responsive Site Navigation](/docs/modern-web-guidance/guides/ui-components/navbar)).
 
 ## 1. Semantics
 
@@ -58,7 +58,7 @@ This is not for switching between views of the same page (tabs) or for site-wide
 
 ### Shaped segments
 
-Pick the simplest technique that produces the shape, and use **one** shape per trail. The snippets are alternatives, not meant to be combined.
+Pick the simplest technique that produces the shape, and use **one** shape per trail. The snippets are alternatives, not meant to be combined. For other shapes and their fallbacks, see [Non-rectangular element shapes](/docs/modern-web-guidance/guides/visual-design/element-shape).
 
 - Selectors are illustrative; use your own hook (`.breadcrumb` here). Scope to `> ol > li > a`.
 - Make the slant or point size responsive with `clamp()` and container units (`cqi`).

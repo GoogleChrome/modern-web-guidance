@@ -2,7 +2,7 @@ project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
 description: Action-oriented guidelines for modern CSS architecture, including the cascade, selectors, scoping, nesting, and design tokens. Use this guide when authoring styles or managing design systems.
 author: Chrome DevRel
-refresh_date: 2026-10-05
+refresh_date: 2026-12-10
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -275,8 +275,9 @@ See [Visual effects](/docs/modern-web-guidance/guides/visual-design/visual-effec
 
 ## 9. Shapes
 
-- Use `corner-shape: squircle` for more aesthetically pleasing curves as a progressive enhancement over regular rounded corners.
-- Use elliptical `border-radius` (e.g., `10px / 20px`) for proportional curves without extra elements.
+Use `corner-shape: squircle` for more aesthetically pleasing curves as a progressive enhancement over regular rounded corners.
+
+See [Non-rectangular element shapes](/docs/modern-web-guidance/guides/visual-design/element-shape) for giving elements non-rectangular shapes such as triangles and other polygons, arrows, speech bubbles, and more.
 
 ## 10. Transitions & animations
 

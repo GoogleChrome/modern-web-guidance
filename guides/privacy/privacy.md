@@ -2,7 +2,7 @@ project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
 description: Action-oriented guidelines for web developers to implement privacy by design, data minimization, third-party audits, and secure data handling. Use this skill when designing applications, integrating third-party services, handling user data, or configuring security headers.
 author: Chrome DevRel
-refresh_date: 2026-05-14
+refresh_date: 2026-12-10
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -179,7 +179,11 @@ Third-party scripts and resources are a common source of privacy leaks. You are 
 document.getElementById('play-btn').addEventListener('click', function() {
   const container = document.getElementById('video-container');
   const videoId = container.dataset.videoId;
-  container.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1" allowfullscreen></iframe>`;
+  const iframe = document.createElement('iframe');
+  iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1`;
+  iframe.allowFullscreen = true;
+  iframe.title = 'Video player';
+  container.replaceChildren(iframe);
 });
 </script>
 ```

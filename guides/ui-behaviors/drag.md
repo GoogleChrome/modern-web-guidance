@@ -2,7 +2,7 @@ project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
 description: Support dragging to move a floating element around the page.
 author: Chrome DevRel
-refresh_date: 2026-11-10
+refresh_date: 2026-12-08
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -81,7 +81,7 @@ function moveTo(left, top) {
 }
 ```
 
-Clamp every pointer and keyboard position through the same helper so the element stays reachable. Re-clamp its current position after viewport or element-size changes. For layout-heavy elements, consider translating during the drag to avoid per-frame layout, then commit the final position to `left` and `top` on release.
+Clamp every pointer and keyboard position through the same helper so the element stays reachable. Re-clamp its current position after viewport or element-size changes. For layout-heavy elements, consider translating during the drag to avoid per-frame layout, then commit the final position to `left` and `top` on release. Do not change the size of the element while dragging.
 
 ## Provide keyboard movement
 

@@ -2,7 +2,7 @@ project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
 description: Comprehensive orientation and cross-cutting principles for implementing WebAuthn and Passkeys in web applications. Use this guide when handling passkey registration, authentication, management, or reauthentication.
 author: Chrome DevRel
-refresh_date: 2026-11-04
+refresh_date: 2026-12-12
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -42,6 +42,9 @@ For backend FIDO2/WebAuthn options generation and signature verification, develo
 *   **Go**: WebAuthn Go Library (github.com/go-webauthn/webauthn)
 *   **Ruby**: WebAuthn Ruby (github.com/cedarcode/webauthn-ruby)
 *   **PHP**: WebAuthn Framework (github.com/web-auth/webauthn-framework)
+
+### Post-Quantum (`ML-DSA`) Readiness
+Keep your backend WebAuthn library and runtime up to date so Relying Parties can negotiate and verify post-quantum **ML-DSA** passkeys (COSE IDs `-48` `ML-DSA-44`, `-49` `ML-DSA-65`, `-50` `ML-DSA-87`) as authenticators adopt them. Always keep options-generation and verification algorithm allowlists in sync, retain classical fallbacks (`-8` `EdDSA`, `-7` `ES256`, `-257` `RS256`), and ensure your credential public-key database column accommodates multi-kilobyte ML-DSA keys (see [Passkey Registration](/docs/modern-web-guidance/guides/security/passkey-registration)).
 
 ## 4. Use Case Reference Matrix
 

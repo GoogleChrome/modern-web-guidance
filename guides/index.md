@@ -1,6 +1,6 @@
 project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
-refresh_date: 2026-12-07
+refresh_date: 2026-12-12
 description: An interactive directory of guides in Modern Web Guidance.
 author: Chrome DevRel
 image_path: image/cover.png
@@ -14,7 +14,7 @@ keywords: googleai,category:AiAndMachineLearning
 
 # Modern Web Guidance guides
 
-{{ macros.Date('December 7, 2026') }}
+{{ macros.Date('December 12, 2026') }}
 
 {% include "/docs/modern-web-guidance/_guide-promo.html" %}
 
@@ -74,6 +74,10 @@ Explore the guides available in Modern Web Guidance organized by category.
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility">
     <div class="guidance-card-title">Improve Text Layout and Legibility</div>
     <div class="guidance-card-desc">Improve the layout and legibility of short standalone text content, such as headings no longer than a few lines, by enabling the browser to apply evenly balanced line breaks when wrapping text.</div>
+  </a>
+  <a class="guidance-card" href="/docs/modern-web-guidance/guides/visual-design/element-shape">
+    <div class="guidance-card-title">Non-rectangular element shapes</div>
+    <div class="guidance-card-desc">Give elements non-rectangular shapes such as triangles, circles, ellipses, polygons, and more, in a way that follows borders, shadows, and hit-testing.</div>
   </a>
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/visual-design/precise-text-alignment">
     <div class="guidance-card-title">Precise Text Alignment</div>
@@ -527,6 +531,10 @@ Explore the guides available in Modern Web Guidance organized by category.
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/forms/sms-otp-form">
     <div class="guidance-card-title">SMS OTP form verification</div>
     <div class="guidance-card-desc">Verify user phone numbers and one-time passcodes delivered over SMS with automatic code extraction and accessible form input.</div>
+  </a>
+  <a class="guidance-card" href="/docs/modern-web-guidance/guides/forms/rating">
+    <div class="guidance-card-title">Star rating</div>
+    <div class="guidance-card-desc">Build a rating component that allows users to provide feedback on a scale (e.g., 1 to 5 stars), with support for half ratings.</div>
   </a>
   <a class="guidance-card" href="/docs/modern-web-guidance/guides/forms/validate-input-after-interaction">
     <div class="guidance-card-title">Validate Input After Interaction</div>

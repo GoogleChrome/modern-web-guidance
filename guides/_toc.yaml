@@ -30,6 +30,8 @@ toc:
   path: /docs/modern-web-guidance/guides/visual-design/expose-canvas-content-to-browser-features
 - title: "Improve Text Layout and Legibility"
   path: /docs/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility
+- title: "Non-rectangular element shapes"
+  path: /docs/modern-web-guidance/guides/visual-design/element-shape
 - title: "Precise Text Alignment"
   path: /docs/modern-web-guidance/guides/visual-design/precise-text-alignment
 - title: "Shaped Cutouts"
@@ -254,6 +256,8 @@ toc:
   path: /docs/modern-web-guidance/guides/forms/select-menu-interaction
 - title: "SMS OTP form verification"
   path: /docs/modern-web-guidance/guides/forms/sms-otp-form
+- title: "Star rating"
+  path: /docs/modern-web-guidance/guides/forms/rating
 - title: "Validate Input After Interaction"
   path: /docs/modern-web-guidance/guides/forms/validate-input-after-interaction
 

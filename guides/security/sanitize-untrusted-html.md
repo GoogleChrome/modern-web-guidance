@@ -2,7 +2,7 @@ project_path: /docs/modern-web-guidance/_project.yaml
 book_path: /docs/modern-web-guidance/_book.yaml
 description: Safely parse and display untrusted HTML content from user input by removing unsafe elements and attributes.
 author: Chrome DevRel
-refresh_date: 2026-11-30
+refresh_date: 2026-12-07
 
 <link rel="stylesheet" href="/docs/modern-web-guidance/landing.css">
 
@@ -94,6 +94,8 @@ preview.replaceChildren(...customDoc.body.childNodes);
 ```
 
 ## Fallbacks & browser support for Sanitizer API
+
+### Fallbacks & browser support for Sanitizer API
 
 {{ macros.BaselineStatus('sanitizer') }}
 
